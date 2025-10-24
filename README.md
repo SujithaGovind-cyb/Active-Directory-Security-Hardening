@@ -1,4 +1,4 @@
-# Active-Directory-Security-Hardening
+# Active Directory Security Hardening
 
 This repository documents the end-to-end process of designing, deploying, and securely hardening a Windows Active Directory (AD) environment and integrated File Server. This project goes beyond basic setup, focusing heavily on establishing a Zero Trust identity perimeter using security best practices, Group Policy Objects (GPO) for configuration management, and Role-Based Access Control (RBAC) for resource permissions. The final environment was rigorously assessed against CIS Benchmarks and industry best practices to ensure a resilient foundation for enterprise operations.
 
